@@ -13,6 +13,7 @@ pair, the AI-aided one; the human-only pair does not exist.
 | Deliverable | Where |
 |---|---|
 | Phase I analysis (executed notebook, 13 figures) | `notebooks/AI_Gangsta_mid_submission.ipynb` (HTML copy: `notebooks/midpoint_phase1.html`; PNGs: `notebooks/figures/`) |
+| Midpoint presentation slides (10 pages, for the ≤ 5-min video) | `presentation/AI_Gangsta_midpoint_slides.pdf` (PowerPoint source alongside; built by `tools/build_slides.py` from the notebook figures) |
 | AI interaction record, Phase I | `AI_INTERACTION_RECORD.md` |
 | Reflection on GenAI usage | `GENAI_REFLECTION.md` |
 | Team and workload files | `team-info.json`, `workload.json`, `Group_situation` |
