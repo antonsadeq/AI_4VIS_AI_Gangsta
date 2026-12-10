@@ -17,3 +17,12 @@
 2. Numbers written into prose before verification (two wrong values in an early readme, found by the AI's own check).
 3. Generalising an interpretation from one example; found and validated by me all the time. 
 4. git issues and complications. 
+
+## Phase II:
+this phase was only human oriented; all the ideas and what to anlayse and what to debug, and all the decisions and almose all the wriitngs as well. 
+the scripts were scripted by the help from Claud code, and validated, and changed in most of the times, if neeeded, by me. 
+
+Due to the human resources limitation, I couldn't do more in this study/anlaysis sadly. I could only debug deeper one main assumption we have had in phase one, and try to find hte resons; why the model behaves in this way. 
+
+
+

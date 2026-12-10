@@ -3,7 +3,7 @@
 **Team AI Gangsta · Anton Sadeq.
 Generally, AI helped in polishing most of the writings in this submission (codes/explainations). Below a detailed overview of the GenAI reflection and the general usage of AI in this submission. 
 
-## 1. What was done by whom
+## What was done by whom
 
 | Component | Done by | How it was validated |
 |---|---|---|
@@ -20,7 +20,7 @@ Generally, AI helped in polishing most of the writings in this submission (codes
 No AI-generated labels, judgements or attributes enter any result. AI was used to *build and run*
 code and to *draft* text, never as a source of data.
 
-## 2. What needed my validation, and why
+## What needed my validation, and why
 
 - **Scores.** AI-written code can be subtly wrong (preprocessing, padding, class order). Rule: nothing
   was analysed until the scripts reproduced the known test score.
@@ -36,3 +36,11 @@ code and to *draft* text, never as a source of data.
 - **Priorities.** AI treats every pattern as equally interesting. That small crops called weed matter
   more than a halo of boundary pixels had to come from me, because it comes from the spraying use case.
 
+## Phase II:
+Everything was human oriented in this phase, and the whole work was done by me in this phase, that's why it's actually limited, because I had to do everything alone. 
+
+the usage of GenAI in this phase was limited to writing the script I used in this study, then I validate, and changed parts of htese codes to fit my use case, then created the notebook, and the writings there are mostly also done by myself. 
+
+the plans and the whole work in this phase was done by me. 
+
+the readme file was modified by Claude code. 
